@@ -88,7 +88,7 @@ input.num:focus{border-color:var(--c,var(--a));box-shadow:0 0 0 3px color-mix(in
 @keyframes rowIn{from{opacity:0;transform:translateX(-24px);background:color-mix(in srgb,var(--text) 10%,transparent)}to{opacity:1;transform:none}}
 .empty{color:var(--muted);font-size:13px}
 .credit{text-align:center;font-size:13px;color:var(--muted);margin:24px 0 8px}
-.credit b{color:var(--text);font-weight:600}
+.credit a{color:var(--b);font-weight:600;text-decoration:underline}
 
 .edit{display:none}
 .edit.on{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px;animation:drop .35s cubic-bezier(.2,.9,.3,1.2)}
@@ -196,7 +196,7 @@ $("thm").onclick=function(){S.theme=isDark()?"light":"dark";save();applyTheme();
 function applyLang(){
   document.documentElement.lang=S.lang;
   $("ttl").textContent=L("title");$("tSug").textContent=L("sug");$("tRm").textContent=L("rm");$("tNew").textContent=L("nw");
-  $("sugAdd").textContent=L("add");$("sugDone").textContent=L("done");$("sugReset").textContent=L("rst");$("undo").textContent=L("undo");$("tHist").textContent=L("hist");$("tBy").innerHTML=L("by")+' <b>Murad Mahmud</b> · v5';
+  $("sugAdd").textContent=L("add");$("sugDone").textContent=L("done");$("sugReset").textContent=L("rst");$("undo").textContent=L("undo");$("tHist").textContent=L("hist");$("tBy").innerHTML=L("by")+' <a href="https://www.facebook.com/murad.m.007" target="_blank" rel="noopener noreferrer">Murad Mahmud</a> · v6';
   $("lbn").classList.toggle("on",S.lang==="bn");$("len").classList.toggle("on",S.lang==="en");
   setReset();
   $("end").textContent=L("end");delete $("end").dataset.sure;$("end").classList.remove("sure");
