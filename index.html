@@ -196,7 +196,7 @@ $("thm").onclick=function(){S.theme=isDark()?"light":"dark";save();applyTheme();
 function applyLang(){
   document.documentElement.lang=S.lang;
   $("ttl").textContent=L("title");$("tSug").textContent=L("sug");$("tRm").textContent=L("rm");$("tNew").textContent=L("nw");
-  $("sugAdd").textContent=L("add");$("sugDone").textContent=L("done");$("sugReset").textContent=L("rst");$("undo").textContent=L("undo");$("tHist").textContent=L("hist");$("tBy").innerHTML=L("by")+' <b>Murad Mahmud</b>';
+  $("sugAdd").textContent=L("add");$("sugDone").textContent=L("done");$("sugReset").textContent=L("rst");$("undo").textContent=L("undo");$("tHist").textContent=L("hist");$("tBy").innerHTML=L("by")+' <b>Murad Mahmud</b> · v5';
   $("lbn").classList.toggle("on",S.lang==="bn");$("len").classList.toggle("on",S.lang==="en");
   setReset();
   $("end").textContent=L("end");delete $("end").dataset.sure;$("end").classList.remove("sure");
