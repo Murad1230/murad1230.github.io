@@ -164,8 +164,8 @@ var FB={apiKey:"AIzaSyBQ_pJIh1dRx7weV6xSRZb9Bs5mAK_x7oU",projectId:"card-app-3ea
 var ON=!!(FB.apiKey&&FB.projectId);
 function docs(){return "https://firestore.googleapis.com/v1/projects/"+FB.projectId+"/databases/(default)/documents/games"}
 var I={
-bn:{title:"কার্ড পয়েন্ট কাউন্টার",sug:"সাজেশন",rm:"সাজেশন বাদ দিতে চিপে ট্যাপ করুন",nw:"নতুন সাজেশন যোগ করুন (যেমন 15 বা -3)",add:"যোগ",done:"হয়ে গেছে",rst:"ডিফল্ট ফিরিয়ে আনুন",nameph:"দলের নাম",own:"নিজের পয়েন্ট",ahead:"পয়েন্ট এগিয়ে",behind:"পয়েন্ট পিছিয়ে",even:"সমান",undo:"আগের অবস্থায়",newg:"নতুন গেম",sure:"নিশ্চিত? আবার ট্যাপ করুন",hist:"হিস্টরি",none:"এখনো কোনো পয়েন্ট নেই",by:"তৈরি করেছেন",dn:["টিম এ","টিম বি"],goal:"টার্গেট",tl:"টার্গেট স্কোর",end:"খেলা শেষ",won:"জিতেছে!",draw:"ড্র",close:"বন্ধ করুন",note:"গেম রেকর্ড (নাম ও স্কোর) অ্যাডমিন প্যানেলে সেভ থাকে",admin:"অ্যাডমিন প্যানেল",pw:"পাসওয়ার্ড",open:"খুলুন",wait:"লোড হচ্ছে...",bad:"ভুল ইমেইল বা পাসওয়ার্ড",net:"সার্ভারে যোগাযোগ হয়নি",local:"Firebase বসানো নেই, শুধু এই ফোনের গেম",nog:"কোনো গেম নেই",count:"মোট গেম",det:"পয়েন্টের হিস্টরি",rs:{target:"টার্গেটে পৌঁছেছে",stop:"মাঝপথে শেষ",reset:"অসম্পূর্ণ"}},
-en:{title:"Card Point Counter",sug:"Suggestions",rm:"Tap a chip to remove it",nw:"Add a new suggestion (e.g. 15 or -3)",add:"Add",done:"Done",rst:"Restore defaults",nameph:"Team name",own:"Custom points",ahead:"points ahead",behind:"points behind",even:"Tied",undo:"Undo",newg:"New game",sure:"Sure? Tap again",hist:"History",none:"No points yet",by:"Made by",dn:["Team A","Team B"],goal:"Target",tl:"Target score",end:"End game",won:"wins!",draw:"Draw",close:"Close",note:"Game records (names and scores) are saved to the admin panel",admin:"Admin panel",pw:"Password",open:"Open",wait:"Loading...",bad:"Wrong email or password",net:"Could not reach the server",local:"Firebase not set, showing this phone only",nog:"No games",count:"Total games",det:"Point history",rs:{target:"Reached target",stop:"Ended early",reset:"Not finished"}}};
+bn:{title:"কার্ড পয়েন্ট কাউন্টার",sug:"সাজেশন",rm:"সাজেশন বাদ দিতে চিপে ট্যাপ করুন",nw:"নতুন সাজেশন যোগ করুন (যেমন 15 বা -3)",add:"যোগ",done:"হয়ে গেছে",rst:"ডিফল্ট ফিরিয়ে আনুন",nameph:"দলের নাম",own:"নিজের পয়েন্ট",ahead:"পয়েন্ট এগিয়ে",behind:"পয়েন্ট পিছিয়ে",even:"সমান",undo:"আগের অবস্থায়",newg:"নতুন গেম",sure:"নিশ্চিত? আবার ট্যাপ করুন",hist:"হিস্টরি",none:"এখনো কোনো পয়েন্ট নেই",by:"তৈরি করেছেন",dn:["টিম এ","টিম বি"],goal:"টার্গেট",tl:"টার্গেট স্কোর",end:"খেলা শেষ",won:"জিতেছে!",draw:"ড্র",close:"বন্ধ করুন",note:"গেম রেকর্ড (নাম ও স্কোর) অ্যাডমিন প্যানেলে সেভ থাকে",admin:"অ্যাডমিন প্যানেল",pw:"পাসওয়ার্ড",open:"খুলুন",wait:"লোড হচ্ছে...",bad:"ভুল ইমেইল বা পাসওয়ার্ড",net:"সার্ভারে যোগাযোগ হয়নি",local:"Firebase বসানো নেই, শুধু এই ফোনের গেম",nog:"কোনো গেম নেই",count:"মোট গেম",det:"পয়েন্টের হিস্টরি",last:"শেষ পয়েন্ট",rs:{target:"টার্গেটে পৌঁছেছে",stop:"মাঝপথে শেষ",reset:"অসম্পূর্ণ",live:"চলছে / শেষ হয়নি"}},
+en:{title:"Card Point Counter",sug:"Suggestions",rm:"Tap a chip to remove it",nw:"Add a new suggestion (e.g. 15 or -3)",add:"Add",done:"Done",rst:"Restore defaults",nameph:"Team name",own:"Custom points",ahead:"points ahead",behind:"points behind",even:"Tied",undo:"Undo",newg:"New game",sure:"Sure? Tap again",hist:"History",none:"No points yet",by:"Made by",dn:["Team A","Team B"],goal:"Target",tl:"Target score",end:"End game",won:"wins!",draw:"Draw",close:"Close",note:"Game records (names and scores) are saved to the admin panel",admin:"Admin panel",pw:"Password",open:"Open",wait:"Loading...",bad:"Wrong email or password",net:"Could not reach the server",local:"Firebase not set, showing this phone only",nog:"No games",count:"Total games",det:"Point history",last:"Last point",rs:{target:"Reached target",stop:"Ended early",reset:"Not finished",live:"Running / not ended"}}};
 var DEF={names:["",""],sugs:[4,7,8,13,-4,-7,-8,-10],v:2,hist:[],lang:"bn",theme:"auto"};
 var S=load(),T=[],shown=[0,0];
 function load(){var o=null;try{var r=localStorage.getItem("cardpoints");if(r)o=JSON.parse(r)}catch(e){}
@@ -218,7 +218,7 @@ function buildTeams(){
     n.onfocus=function(e){e.target.select()};
     n.onkeydown=function(e){if(e.key==="Enter")e.target.blur()};
     n.oninput=function(e){S.names[i]=e.target.value;save();renderLog(false)};
-    n.onblur=function(e){var v=e.target.value.trim();S.names[i]=v;e.target.value=nm(i);save();renderLog(false)};
+    n.onblur=function(e){var v=e.target.value.trim();S.names[i]=v;e.target.value=nm(i);save();renderLog(false);if(S.gid&&!S.over&&S.hist.length)record("live")};
     go.onclick=function(){var p=parseInt(inp.value,10);if(!isNaN(p)&&p!==0){add(i,p);inp.value=""}};
     el.appendChild(d);
     T[i]={el:d,nm:n,inp:inp,go:go,lbl:d.querySelector(".sec .lbl"),score:d.querySelector(".score"),lead:d.querySelector(".lead"),chips:d.querySelector(".chips")};
@@ -235,16 +235,26 @@ function buildChips(anim){
       b.textContent=(p>0?"+":"")+p;b.onclick=function(){add(i,p)};ch.appendChild(b)});
   });
 }
-function add(i,p){if(S.over)return;S.hist.push({t:i,p:p});save();update(i,p,true);if(total(i)>=S.target)finish("target")}
+function add(i,p){if(S.over)return;S.hist.push({t:i,p:p});save();update(i,p,true);if(total(i)>=S.target)finish("target");else record("live")}
 
 /* game record */
 function record(reason){
-  var a=total(0),b=total(1);
-  var g={id:Date.now().toString(36)+Math.random().toString(36).slice(2,8),at:new Date().toISOString(),
-    a:nm(0),b:nm(1),sa:a,sb:b,w:reason==="reset"?-1:a>b?0:b>a?1:2,r:reason,h:S.hist.map(function(x){return[x.t,x.p]})};
-  S.games.push(g);if(S.games.length>200)S.games.shift();
-  if(ON)S.out.push({action:"save",game:g});
-  save();send();return g;
+  var a=total(0),b=total(1),now=new Date().toISOString();
+  if(!S.gid){S.gid=Date.now().toString(36)+Math.random().toString(36).slice(2,8);S.start=now}
+  var g={id:S.gid,at:S.start,up:now,a:nm(0),b:nm(1),sa:a,sb:b,
+    w:(reason==="reset"||reason==="live")?-1:a>b?0:b>a?1:2,r:reason,h:S.hist.map(function(x){return[x.t,x.p]})};
+  S.games=S.games.filter(function(x){return x.id!==g.id});S.games.push(g);if(S.games.length>200)S.games.shift();
+  queue({action:"save",game:g},g.id);return g;
+}
+/* eki game er purono pending update bad diye notun ta rakhe */
+function queue(m,id){
+  if(ON){var keep=sending?1:0;
+    S.out=S.out.filter(function(x,k){return k<keep||(x.action==="save"?x.game.id:x.id)!==id});S.out.push(m)}
+  save();send();
+}
+function drop(){
+  var id=S.gid;if(!id)return;S.gid=null;
+  S.games=S.games.filter(function(g){return g.id!==id});queue({action:"remove",id:id},id);
 }
 var sending=false;
 function send(){
@@ -265,7 +275,7 @@ function showWin(){
 }
 function newGame(){
   if(!S.over&&S.hist.length)record("reset");
-  S.over=null;S.hist=[];S.names=["",""];save();
+  S.over=null;S.gid=null;S.hist=[];S.names=["",""];save();
   [0,1].forEach(function(i){T[i].nm.value=nm(i)});$("win").classList.remove("on");update(-1,0,false);
 }
 function update(bt,p,newRow){
@@ -294,8 +304,8 @@ function renderLog(newRow){
 }
 
 $("undo").onclick=function(){
-  if(S.over){var id=S.over;S.over=null;S.games=S.games.filter(function(g){return g.id!==id});if(ON)S.out.push({action:"remove",id:id})}
-  var h=S.hist.pop();save();send();update(h?h.t:-1,0,false)};
+  S.over=null;var h=S.hist.pop();save();
+  if(h){if(S.hist.length)record("live");else drop()}update(h?h.t:-1,0,false)};
 var rb=$("reset"),rt;
 function setReset(){rb.textContent=rb.dataset.sure?L("sure"):L("newg")}
 rb.onclick=function(){
@@ -358,6 +368,7 @@ function showGames(list){
   list.slice().reverse().forEach(function(g){
     var d=el("div","",box);d.className="game";
     el("div",new Date(g.at).toLocaleString(),d);
+    if(g.up)el("div",L("last")+": "+new Date(g.up).toLocaleString(),d);
     el("b",g.a+" "+g.sa+" – "+g.sb+" "+g.b,d);
     el("div",(g.w===0?"🏆 "+g.a:g.w===1?"🏆 "+g.b:g.w===2?L("draw"):"—")+" · "+(L("rs")[g.r]||""),d);
     var x=el("details","",d);el("summary",L("det"),x);
